@@ -200,6 +200,13 @@ export default function MovieDetails({
         >
           <Ionicons name="ellipsis-vertical" size={24} color="white" />
         </TouchableOpacity>
+        <TouchableOpacity
+          onPress={() => router.back()}
+          activeOpacity={0.75}
+          className="absolute top-12 left-4 z-50 p-2"
+        >
+          <Ionicons name="arrow-back" size={24} color="white" />
+        </TouchableOpacity>
       </View>
     </>
   );

@@ -182,6 +182,13 @@ export default function TVDetails({
         >
           <Ionicons name="ellipsis-vertical" size={24} color="white" />
         </TouchableOpacity>
+        <TouchableOpacity
+          onPress={() => router.back()}
+          activeOpacity={0.75}
+          className="absolute top-12 left-4 z-50 p-2"
+        >
+          <Ionicons name="arrow-back" size={24} color="white" />
+        </TouchableOpacity>
         <View className="ms-5 me-5 sm:px-8 md:px-24"></View>
       </View>
     </>
