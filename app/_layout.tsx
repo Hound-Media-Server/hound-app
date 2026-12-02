@@ -91,7 +91,7 @@ function RootLayoutNav() {
           name="stream/[encoded_data]"
           options={{
             headerShown: false,
-            presentation: Platform.isTV ? "card" : "modal",
+            presentation: Platform.isTV ? "card" : "fullScreenModal",
             animation: "fade",
           }}
         />
